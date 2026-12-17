@@ -4,6 +4,12 @@ const data = {
             year: 2026,
             data: [
                 {
+                    name: "Space traffic",
+                    description: "A 2D simulation of cargo transport between space bodies in solar system, written in C# with Avalonia UI. Created as a semester project.",
+                    link: "https://github.com/JustTomas3250/UPG-spacetraffic",
+                    img: "spaceTraffic.png"
+                },
+                {
                     name: "WEB Jídelny",
                     description: "This website was created as a school project. It simulates a school cafeteria and uses technologies such as PHP, databases, etc.",
                     link: "https://github.com/JustTomas3250/JidelnaWEB",
