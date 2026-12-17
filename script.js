@@ -8,7 +8,7 @@ function generate() {
             projects.append(document.createElement("hr"))
         }
 
-        year.class = "year"
+        year.setAttribute("class", "year")
         year.innerText = e.year
         projects.append(year)
 
